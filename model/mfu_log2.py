@@ -52,7 +52,7 @@ def mfu_log2_w8(a: int) -> int:
     Input:
         a: 9 bits unsigned integer, value range [256, 511], fixed-point format ufix(9,8)
     Return:
-        9 bits unsigned integer, fixed-point format ufix(8,8)
+        8 bits unsigned integer, fixed-point format ufix(8,8)
     """
 
     if not 256 <= a <= 511:
@@ -81,6 +81,7 @@ def mfu_log2_w12(a: int) -> int:
     return z
 
 
+@cache
 def _w16_coefficients(segment: int) -> tuple[int, int]:
     """Return the Q8 base and linear slope for one equal-width segment."""
 
@@ -108,7 +109,7 @@ def mfu_log2_w16(a: int) -> int:
     remainder = fraction & 0xFF
     base, slope = _w16_coefficients(segment)
     numerator = (base << 8) + (slope * remainder)
-    z = (numerator + (1 << (_W16_COEFF_FRAC_BITS + 7))) >> (_W16_COEFF_FRAC_BITS + 8)
+    z = (numerator + (1 << 9)) >> 10
     return z
 
 
