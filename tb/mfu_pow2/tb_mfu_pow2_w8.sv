@@ -48,7 +48,7 @@ task automatic check_error_range;
     worst_input = 0;
 
     for (int unsigned value = MinInput; value <= MaxInput; value++) begin
-        a = value[Width:0];
+        a = value[Width-1:0];
         #1;
         ideal_ulp = $pow(2.0, value / 256.0) * 256.0;
         error_ulp = z - ideal_ulp;

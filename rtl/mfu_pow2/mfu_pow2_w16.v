@@ -11,7 +11,7 @@ module mfu_pow2_w16 (
 );
 
 // Local constants
-localparam [9:0] ROUND_BIAS = 10'd512;
+localparam [27:0] ROUND_BIAS = 28'd512;
 
 
 // Local signals/variables

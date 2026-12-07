@@ -6,7 +6,6 @@
 
 
 module mfu_log2_w24 (
-    // Data interface
     input [24:0] a,     // input data, a[24] must be 1, fixed-point format ufix(25,24)
     output [23:0] z     // output data, fixed-point format ufix(24,24)
 );

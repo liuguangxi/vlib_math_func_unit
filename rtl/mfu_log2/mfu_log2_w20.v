@@ -6,7 +6,6 @@
 
 
 module mfu_log2_w20 (
-    // Data interface
     input [20:0] a,     // input data, a[20] must be 1, fixed-point format ufix(21,20)
     output [19:0] z     // output data, fixed-point format ufix(20,20)
 );
