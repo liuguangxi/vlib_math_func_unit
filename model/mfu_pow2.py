@@ -87,13 +87,9 @@ def _w16_coefficients(segment: int) -> tuple[int, int]:
 
     x0 = segment / _W16_SEGMENTS
     x1 = (segment + 1) / _W16_SEGMENTS
-    base = _round_positive(
-        math.pow(2, x0) * _W16_OUTPUT_SCALE * _W16_COEFF_SCALE
-    )
+    base = _round_positive(math.pow(2, x0) * _W16_OUTPUT_SCALE * _W16_COEFF_SCALE)
     next_base = math.pow(2, x1) * _W16_OUTPUT_SCALE
-    slope = _round_positive(
-        (next_base - (base / _W16_COEFF_SCALE)) * _W16_COEFF_SCALE
-    )
+    slope = _round_positive((next_base - (base / _W16_COEFF_SCALE)) * _W16_COEFF_SCALE)
     return base, slope
 
 
