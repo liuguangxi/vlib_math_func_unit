@@ -31,7 +31,7 @@ def _round_positive(value: float) -> int:
 
 
 def mfu_invsqrt_w4(a: int) -> int:
-    """Return the square root approximation corresponding to parameter w = 4.
+    """Return the reciprocal square root approximation corresponding to parameter w = 4.
     Input:
         a: 4 bits unsigned integer, value range [4, 15], fixed-point format ufix(4,4)
     Return:
@@ -48,7 +48,7 @@ def mfu_invsqrt_w4(a: int) -> int:
 
 
 def mfu_invsqrt_w8(a: int) -> int:
-    """Return the square root approximation corresponding to parameter w = 8.
+    """Return the reciprocal square root approximation corresponding to parameter w = 8.
     Input:
         a: 8 bits unsigned integer, value range [64, 255], fixed-point format ufix(8,8)
     Return:
@@ -65,7 +65,7 @@ def mfu_invsqrt_w8(a: int) -> int:
 
 
 def mfu_invsqrt_w12(a: int) -> int:
-    """Return the square root approximation corresponding to parameter w = 12.
+    """Return the reciprocal square root approximation corresponding to parameter w = 12.
     Input:
         a: 12 bits unsigned integer, value range [1024, 4095], fixed-point format ufix(12,12)
     Return:
