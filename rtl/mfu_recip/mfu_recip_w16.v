@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_recip_w16.v
 //
-// Combinational reciprocal approximation corresponding to parameter w = 16.
+// Combinational reciprocal approximation for parameter w = 16.
 //==============================================================================
 
 

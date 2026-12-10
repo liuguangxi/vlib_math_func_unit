@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_invsqrt_w20.v
 //
-// Combinational reciprocal square root approximation corresponding to parameter w = 20.
+// Combinational reciprocal square root approximation for parameter w = 20.
 //==============================================================================
 
 

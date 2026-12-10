@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_sqrt_w20.v
 //
-// Combinational square root approximation corresponding to parameter w = 20.
+// Combinational square root approximation for parameter w = 20.
 //==============================================================================
 
 

@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_sqrt_w12.v
 //
-// Combinational square root approximation corresponding to parameter w = 12.
+// Combinational square root approximation for parameter w = 12.
 //==============================================================================
 
 

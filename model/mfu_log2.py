@@ -31,7 +31,7 @@ def _round_positive(value: float) -> int:
 
 
 def mfu_log2_w4(a: int) -> int:
-    """Return the log2 approximation corresponding to parameter w = 4.
+    """Return the log2 approximation for parameter w = 4.
     Input:
         a: 5 bits unsigned integer, value range [16, 31], fixed-point format ufix(5,4)
     Return:
@@ -48,7 +48,7 @@ def mfu_log2_w4(a: int) -> int:
 
 
 def mfu_log2_w8(a: int) -> int:
-    """Return the log2 approximation corresponding to parameter w = 8.
+    """Return the log2 approximation for parameter w = 8.
     Input:
         a: 9 bits unsigned integer, value range [256, 511], fixed-point format ufix(9,8)
     Return:
@@ -65,7 +65,7 @@ def mfu_log2_w8(a: int) -> int:
 
 
 def mfu_log2_w12(a: int) -> int:
-    """Return the log2 approximation corresponding to parameter w = 12.
+    """Return the log2 approximation for parameter w = 12.
     Input:
         a: 13 bits unsigned integer, value range [4096, 8191], fixed-point format ufix(13,12)
     Return:
@@ -94,7 +94,7 @@ def _w16_coefficients(segment: int) -> tuple[int, int]:
 
 
 def mfu_log2_w16(a: int) -> int:
-    """Return the log2 approximation corresponding to parameter w = 16.
+    """Return the log2 approximation for parameter w = 16.
     Input:
         a: 17 bits unsigned integer, value range [65536, 131071], fixed-point format ufix(17,16)
     Return:
@@ -131,7 +131,7 @@ def _w20_coefficients(segment: int) -> tuple[int, int, int]:
 
 
 def mfu_log2_w20(a: int) -> int:
-    """Return the log2 approximation corresponding to parameter w = 20.
+    """Return the log2 approximation for parameter w = 20.
     Input:
         a: 21 bits unsigned integer, value range [1048576, 2097151], fixed-point format ufix(21,20)
     Return:
@@ -174,7 +174,7 @@ def _w24_coefficients(segment: int) -> tuple[int, int, int]:
 
 
 def mfu_log2_w24(a: int) -> int:
-    """Return the log2 approximation corresponding to parameter w = 24.
+    """Return the log2 approximation for parameter w = 24.
     Input:
         a: 25 bits unsigned integer, value range [16777216, 33554431], fixed-point format ufix(25,24)
     Return:

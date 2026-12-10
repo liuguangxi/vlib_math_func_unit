@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_sqrt_w16.v
 //
-// Combinational square root approximation corresponding to parameter w = 16.
+// Combinational square root approximation for parameter w = 16.
 //==============================================================================
 
 

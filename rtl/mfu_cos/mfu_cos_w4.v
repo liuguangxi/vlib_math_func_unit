@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_cos_w4.v
 //
-// Combinational cosine approximation corresponding to parameter w = 4.
+// Combinational cosine approximation for parameter w = 4.
 //==============================================================================
 
 

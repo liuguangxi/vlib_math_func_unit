@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_cos_w20.v
 //
-// Combinational cosine approximation corresponding to parameter w = 20.
+// Combinational cosine approximation for parameter w = 20.
 //==============================================================================
 
 

@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_log2_w24.v
 //
-// Combinational base-2 logarithm approximation corresponding to parameter w = 24.
+// Combinational base-2 logarithm approximation for parameter w = 24.
 //==============================================================================
 
 

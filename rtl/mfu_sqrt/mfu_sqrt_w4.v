@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_sqrt_w4.v
 //
-// Combinational square root approximation corresponding to parameter w = 4.
+// Combinational square root approximation for parameter w = 4.
 //==============================================================================
 
 
