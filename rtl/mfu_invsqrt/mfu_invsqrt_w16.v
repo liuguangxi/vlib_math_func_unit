@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_invsqrt_w16.v
 //
-// Combinational reciprocal square root approximation corresponding to parameter w = 16.
+// Combinational reciprocal square root approximation for parameter w = 16.
 //==============================================================================
 
 

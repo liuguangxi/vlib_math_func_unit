@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_tan_w8.v
 //
-// Combinational tangent approximation corresponding to parameter w = 8.
+// Combinational tangent approximation for parameter w = 8.
 //==============================================================================
 
 

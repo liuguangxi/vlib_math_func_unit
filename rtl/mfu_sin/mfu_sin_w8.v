@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_sin_w8.v
 //
-// Combinational sine approximation corresponding to parameter w = 8.
+// Combinational sine approximation for parameter w = 8.
 //==============================================================================
 
 

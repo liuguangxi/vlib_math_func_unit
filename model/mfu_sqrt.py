@@ -31,7 +31,7 @@ def _round_positive(value: float) -> int:
 
 
 def mfu_sqrt_w4(a: int) -> int:
-    """Return the square root approximation corresponding to parameter w = 4.
+    """Return the square root approximation for parameter w = 4.
     Input:
         a: 4 bits unsigned integer, value range [4, 15], fixed-point format ufix(4,4)
     Return:
@@ -48,7 +48,7 @@ def mfu_sqrt_w4(a: int) -> int:
 
 
 def mfu_sqrt_w8(a: int) -> int:
-    """Return the square root approximation corresponding to parameter w = 8.
+    """Return the square root approximation for parameter w = 8.
     Input:
         a: 8 bits unsigned integer, value range [64, 255], fixed-point format ufix(8,8)
     Return:
@@ -65,7 +65,7 @@ def mfu_sqrt_w8(a: int) -> int:
 
 
 def mfu_sqrt_w12(a: int) -> int:
-    """Return the square root approximation corresponding to parameter w = 12.
+    """Return the square root approximation for parameter w = 12.
     Input:
         a: 12 bits unsigned integer, value range [1024, 4095], fixed-point format ufix(12,12)
     Return:
@@ -95,7 +95,7 @@ def _w16_coefficients(segment: int) -> tuple[int, int]:
 
 
 def mfu_sqrt_w16(a: int) -> int:
-    """Return the square root approximation corresponding to parameter w = 16.
+    """Return the square root approximation for parameter w = 16.
     Input:
         a: 16 bits unsigned integer, value range [16384, 65535], fixed-point format ufix(16,16)
     Return:
@@ -131,7 +131,7 @@ def _w20_coefficients(segment: int) -> tuple[int, int, int]:
 
 
 def mfu_sqrt_w20(a: int) -> int:
-    """Return the square root approximation corresponding to parameter w = 20.
+    """Return the square root approximation for parameter w = 20.
     Input:
         a: 20 bits unsigned integer, value range [262144, 1048575], fixed-point format ufix(20,20)
     Return:
@@ -172,7 +172,7 @@ def _w24_coefficients(segment: int) -> tuple[int, int, int]:
 
 
 def mfu_sqrt_w24(a: int) -> int:
-    """Return the square root approximation corresponding to parameter w = 24.
+    """Return the square root approximation for parameter w = 24.
     Input:
         a: 24 bits unsigned integer, value range [4194304, 16777215], fixed-point format ufix(24,24)
     Return:

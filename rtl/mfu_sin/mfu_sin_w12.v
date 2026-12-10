@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_sin_w12.v
 //
-// Combinational sine approximation corresponding to parameter w = 12.
+// Combinational sine approximation for parameter w = 12.
 //==============================================================================
 
 

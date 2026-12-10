@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_cos_w8.v
 //
-// Combinational cosine approximation corresponding to parameter w = 8.
+// Combinational cosine approximation for parameter w = 8.
 //==============================================================================
 
 

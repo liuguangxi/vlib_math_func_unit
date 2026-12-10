@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_log2_w16.v
 //
-// Combinational base-2 logarithm approximation corresponding to parameter w = 16.
+// Combinational base-2 logarithm approximation for parameter w = 16.
 //==============================================================================
 
 

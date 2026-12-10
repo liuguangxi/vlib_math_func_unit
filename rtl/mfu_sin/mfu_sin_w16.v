@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_sin_w16.v
 //
-// Combinational sine approximation corresponding to parameter w = 16.
+// Combinational sine approximation for parameter w = 16.
 //==============================================================================
 
 

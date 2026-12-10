@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_tan_w20.v
 //
-// Combinational tangent approximation corresponding to parameter w = 20.
+// Combinational tangent approximation for parameter w = 20.
 //==============================================================================
 
 

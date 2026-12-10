@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_tan_w4.v
 //
-// Combinational tangent approximation corresponding to parameter w = 4.
+// Combinational tangent approximation for parameter w = 4.
 //==============================================================================
 
 

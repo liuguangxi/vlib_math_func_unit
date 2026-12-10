@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_sqrt_w8.v
 //
-// Combinational square root approximation corresponding to parameter w = 8.
+// Combinational square root approximation for parameter w = 8.
 //==============================================================================
 
 

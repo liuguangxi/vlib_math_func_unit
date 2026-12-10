@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_pow2_w4.v
 //
-// Combinational base-2 exponential approximation corresponding to parameter w = 4.
+// Combinational base-2 exponential approximation for parameter w = 4.
 //==============================================================================
 
 

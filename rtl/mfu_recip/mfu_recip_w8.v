@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_recip_w8.v
 //
-// Combinational reciprocal approximation corresponding to parameter w = 8.
+// Combinational reciprocal approximation for parameter w = 8.
 //==============================================================================
 
 

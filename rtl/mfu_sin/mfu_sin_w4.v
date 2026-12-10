@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_sin_w4.v
 //
-// Combinational sine approximation corresponding to parameter w = 4.
+// Combinational sine approximation for parameter w = 4.
 //==============================================================================
 
 

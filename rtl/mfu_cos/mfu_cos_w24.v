@@ -1,7 +1,7 @@
 //==============================================================================
 // mfu_cos_w24.v
 //
-// Combinational cosine approximation corresponding to parameter w = 24.
+// Combinational cosine approximation for parameter w = 24.
 //==============================================================================
 
 

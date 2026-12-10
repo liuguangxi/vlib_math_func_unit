@@ -8,7 +8,7 @@ from mfu_sin import mfu_sin_w16, mfu_sin_w20, mfu_sin_w24
 
 
 def mfu_cos_w4(a: int) -> int:
-    """Return the cosine approximation corresponding to parameter w = 4.
+    """Return the cosine approximation for parameter w = 4.
     Input:
         a: 4 bits unsigned integer, value range [0, 15], fixed-point format ufix(4,3)
     Return:
@@ -25,7 +25,7 @@ def mfu_cos_w4(a: int) -> int:
 
 
 def mfu_cos_w8(a: int) -> int:
-    """Return the cosine approximation corresponding to parameter w = 8.
+    """Return the cosine approximation for parameter w = 8.
     Input:
         a: 8 bits unsigned integer, value range [0, 255], fixed-point format ufix(8,7)
     Return:
@@ -42,7 +42,7 @@ def mfu_cos_w8(a: int) -> int:
 
 
 def mfu_cos_w12(a: int) -> int:
-    """Return the cosine approximation corresponding to parameter w = 12.
+    """Return the cosine approximation for parameter w = 12.
     Input:
         a: 12 bits unsigned integer, value range [0, 4095], fixed-point format ufix(12,11)
     Return:
@@ -59,7 +59,7 @@ def mfu_cos_w12(a: int) -> int:
 
 
 def mfu_cos_w16(a: int) -> int:
-    """Return the cosine approximation corresponding to parameter w = 16.
+    """Return the cosine approximation for parameter w = 16.
     Input:
         a: 16 bits unsigned integer, value range [0, 65535], fixed-point format ufix(16,15)
     Return:
@@ -76,7 +76,7 @@ def mfu_cos_w16(a: int) -> int:
 
 
 def mfu_cos_w20(a: int) -> int:
-    """Return the cosine approximation corresponding to parameter w = 20.
+    """Return the cosine approximation for parameter w = 20.
     Input:
         a: 20 bits unsigned integer, value range [0, 1048575], fixed-point format ufix(20,19)
     Return:
@@ -93,7 +93,7 @@ def mfu_cos_w20(a: int) -> int:
 
 
 def mfu_cos_w24(a: int) -> int:
-    """Return the cosine approximation corresponding to parameter w = 24.
+    """Return the cosine approximation for parameter w = 24.
     Input:
         a: 24 bits unsigned integer, value range [0, 16777215], fixed-point format ufix(24,23)
     Return:
