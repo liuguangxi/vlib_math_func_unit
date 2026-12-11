@@ -155,7 +155,8 @@ def mfu_tanh_w20(a: int) -> int:
     denominator = width * width * 4
     numerator = (base * width * width) + (delta * remainder * width)
     numerator += 4 * curve * remainder * (width - remainder)
-    return (numerator + (denominator // 2)) // denominator
+    z = (numerator + (denominator // 2)) // denominator
+    return z
 
 
 @cache
@@ -193,4 +194,5 @@ def mfu_tanh_w24(a: int) -> int:
     denominator = width * width * 4
     numerator = (base * width * width) + (delta * remainder * width)
     numerator += 4 * curve * remainder * (width - remainder)
-    return (numerator + (denominator // 2)) // denominator
+    z =  (numerator + (denominator // 2)) // denominator
+    return z
