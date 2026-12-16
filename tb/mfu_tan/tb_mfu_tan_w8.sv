@@ -39,13 +39,13 @@ mfu_tan_w8 dut (
 task automatic check_error_range;
     real ideal_ulp;
     real error_ulp;
-    real worse_error;
+    real worst_error;
     int unsigned worst_input;
 
     a = 'd0;
     num_test = 0;
     num_fail = 0;
-    worse_error = 0.0;
+    worst_error = 0.0;
     worst_input = 0;
 
     for (int unsigned value = MinInput; value <= MaxInput; value++) begin
@@ -56,8 +56,8 @@ task automatic check_error_range;
         if (error_ulp < 0.0) error_ulp = -error_ulp;
 
         num_test++;
-        if (error_ulp > worse_error) begin
-            worse_error = error_ulp;
+        if (error_ulp > worst_error) begin
+            worst_error = error_ulp;
             worst_input = value;
         end
 
@@ -70,10 +70,10 @@ task automatic check_error_range;
 
     if (num_fail == 0)
         $display("PASS (Total %0d, max abs error %0.8f ulp at a = %0d)",
-                 num_test, worse_error, worst_input);
+                 num_test, worst_error, worst_input);
     else
         $display("FAIL (Total %0d / Fail %0d, max abs error %0.8f ulp at a = %0d)",
-                 num_test, num_fail, worse_error, worst_input);
+                 num_test, num_fail, worst_error, worst_input);
 endtask
 
 
