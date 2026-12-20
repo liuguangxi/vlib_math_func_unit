@@ -42,26 +42,29 @@ def mfu_atan2_w8(y: int, x: int) -> int:
         raise ValueError("x must be in the range [-128, 127]")
 
     frac_bits = 11
-    x_value = x << 7
-    y_value = y << 7
     angle = 0
     if x < 0:
-        angle = (1 << frac_bits)
-        x_value = -x_value
-        y_value = -y_value
+        angle = 1 << frac_bits
+        x = -x
+        y = -y
+
+    for _ in range(7):
+        if x >= 64 or y < -64 or y >= 64:
+            break
+        x <<= 1
+        y <<= 1
+
+    x_value = x << 2
+    y_value = y << 2
 
     angle_steps = (512, 302, 160, 81, 41, 20, 10, 5)
     for index, angle_step in enumerate(angle_steps):
         x_shift = x_value >> index
         y_shift = y_value >> index
-        if y_value >= 0:
-            x_value += y_shift
-            y_value -= x_shift
-            angle += angle_step
-        else:
-            x_value -= y_shift
-            y_value += x_shift
-            angle -= angle_step
+        d = 1 if y_value >= 0 else -1
+        if index <= 2: x_value += d * y_shift
+        if index <= 6: y_value -= d * x_shift
+        angle += d * angle_step
 
     rounded = (angle + (1 << 3)) >> 4
     z = 0 if (x == 0 and y == 0) else rounded & 0xFF
@@ -83,27 +86,75 @@ def mfu_atan2_w12(y: int, x: int) -> int:
         raise ValueError("x must be in the range [-2048, 2047]")
 
     frac_bits = 15
-    x_value = x << 11
-    y_value = y << 11
     angle = 0
     if x < 0:
         angle = 1 << frac_bits
-        x_value = -x_value
-        y_value = -y_value
+        x = -x
+        y = -y
+
+    for _ in range(11):
+        if x >= 1024 or y < -1024 or y >= 1024:
+            break
+        x <<= 1
+        y <<= 1
+
+    x_value = x << 3
+    y_value = y << 3
 
     angle_steps = (8192, 4836, 2555, 1297, 651, 326, 163, 81, 41, 20, 10, 5)
     for index, angle_step in enumerate(angle_steps):
         x_shift = x_value >> index
         y_shift = y_value >> index
-        if y_value >= 0:
-            x_value += y_shift
-            y_value -= x_shift
-            angle += angle_step
-        else:
-            x_value -= y_shift
-            y_value += x_shift
-            angle -= angle_step
+        d = 1 if y_value >= 0 else -1
+        if index <= 4: x_value += d * y_shift
+        if index <= 10: y_value -= d * x_shift
+        angle += d * angle_step
 
     rounded = (angle + (1 << 3)) >> 4
     z = 0 if (x == 0 and y == 0) else rounded & 0xFFF
+    return z
+
+
+def mfu_atan2_w16(y: int, x: int) -> int:
+    """Return the four quadrant inverse tangent approximation for parameter w = 16.
+    Input:
+        y: 16 bits signed integer, value range [-32768, 32767], fixed-point format sfix(16,15)
+        x: 16 bits signed integer, value range [-32768, 32767], fixed-point format sfix(16,15)
+    Return:
+        16 bits unsigned integer, fixed-point format ufix(16,15)
+    """
+
+    if not -32768 <= y <= 32767:
+        raise ValueError("y must be in the range [-32768, 32767]")
+    if not -32768 <= x <= 32767:
+        raise ValueError("x must be in the range [-32768, 32767]")
+
+    frac_bits = 20
+    angle = 0
+    if x < 0:
+        angle = 1 << frac_bits
+        x = -x
+        y = -y
+
+    for _ in range(15):
+        if x >= 16384 or y < -16384 or y >= 16384:
+            break
+        x <<= 1
+        y <<= 1
+
+    x_value = x << 4
+    y_value = y << 4
+
+    angle_steps = (262144, 154753, 81767, 41506, 20834, 10427, 5215, 2608,
+                   1304, 652, 326, 163, 81, 41, 20, 10)
+    for index, angle_step in enumerate(angle_steps):
+        x_shift = x_value >> index
+        y_shift = y_value >> index
+        d = 1 if y_value >= 0 else -1
+        if index <= 6: x_value += d * y_shift
+        if index <= 14: y_value -= d * x_shift
+        angle += d * angle_step
+
+    rounded = (angle + (1 << 4)) >> 5
+    z = 0 if (x == 0 and y == 0) else rounded & 0xFFFF
     return z
