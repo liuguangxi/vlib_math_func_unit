@@ -35,8 +35,8 @@ The implementations use the method that best fits each function and width, inclu
 | `asin` | inverse sine | $\displaystyle\frac{\arcsin(x)}{\pi}$ |
 | `acos` | inverse cosine | $\displaystyle\frac{\arccos(x)}{\pi}$ |
 | `atan` | inverse tangent | $\displaystyle\frac{\arctan(x)}{\pi}$ |
-| `atan2` | four quadrant inverse tangent | $\displaystyle\frac{\operatorname{arctan2}(y, x)}{\pi}$ |
-| `atanh` | inverse hyperbolic tangent | $\operatorname{arctanh}(x)$ |
+| `atan2` | four quadrant inverse tangent | $\displaystyle\frac{\mathrm{arctan2}(y, x)}{\pi}$ |
+| `atanh` | inverse hyperbolic tangent | $\mathrm{arctanh}(x)$ |
 | `log2` | base-2 logarithm | $\log_2(x)$ |
 | `pow2` | base-2 exponential | $2^x$ |
 | `sigmoid` | sigmoid function | $\displaystyle\frac{1}{1+\mathrm{e}^{-x}}$ |

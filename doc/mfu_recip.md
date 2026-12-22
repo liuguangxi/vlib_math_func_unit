@@ -23,11 +23,11 @@ To use the unit for a positive value outside this range, write $x=m\times 2^e$, 
 
 ## Algorithm and Implementation
 
-Let $S=2^w$ and $f(A)=S^2/A$. The `w4`, `w8`, and `w12` modules use the low $w$ input bits as a lookup-table address. Each entry stores $\operatorname{round}(f(A))$, the reciprocal output code rounded to the nearest integer.
+Let $S=2^w$ and $f(A)=S^2/A$. The `w4`, `w8`, and `w12` modules use the low $w$ input bits as a lookup-table address. Each entry stores $\mathrm{round}(f(A))$, the reciprocal output code rounded to the nearest integer.
 
 For the interpolated modules, divide the input-code interval into $N$ equal segments of width $L=S/N$. For input code $A$, compute the segment index $s=\lfloor(A-S)/L\rfloor$, the remainder $r=(A-S)-sL$, and local position $t=r/L$. Segment endpoints are $A_0=S+sL$ and $A_1=A_0+L$.
 
-The `w16` module uses $N=256$ and linear interpolation. Its table stores Q2 integer coefficients $B=\operatorname{round}(4f(A_0))$ and $D=\operatorname{round}(4(f(A_0)-f(A_1)))$. The output code is calculated with integer arithmetic and round-to-nearest:
+The `w16` module uses $N=256$ and linear interpolation. Its table stores Q2 integer coefficients $B=\mathrm{round}(4f(A_0))$ and $D=\mathrm{round}(4(f(A_0)-f(A_1)))$. The output code is calculated with integer arithmetic and round-to-nearest:
 $$
 Z=\left\lfloor\frac{BL-Dr+2L}{4L}\right\rfloor.
 $$
@@ -35,9 +35,9 @@ $$
 The `w20` and `w24` modules use $N=64$ and $N=256$, respectively, and quadratic interpolation. Each segment stores Q2 integer coefficients
 $$
 \begin{array}{l}
-B=\operatorname{round}(4f(A_0)),\\
-D=\operatorname{round}(4(f(A_0)-f(A_1))),\\
-C=\operatorname{round}\left(4\left(\frac{f(A_0)+f(A_1)}{2}-f(A_0+L/2)\right)\right).
+B=\mathrm{round}(4f(A_0)),\\
+D=\mathrm{round}(4(f(A_0)-f(A_1))),\\
+C=\mathrm{round}\left(4\left(\frac{f(A_0)+f(A_1)}{2}-f(A_0+L/2)\right)\right).
 \end{array}
 $$
 
