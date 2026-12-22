@@ -12,6 +12,7 @@ The `mfu_recip_w*` modules compute an unsigned fixed-point approximation of $1/x
 Here, `w` is the number of fractional bits. It is part of the module name (`w4`, `w8`, `w12`, `w16`, `w20`, or `w24`); the RTL modules have no parameters. The supported input range is $[1, 2)$ and the corresponding output range is $(1/2, 1]$.
 
 For integer input code $A$, $x=A/2^w$, and the ideal output code is $2^w/x=2^{2w}/A$. One output ULP is the value of the least significant output bit, $2^{-w}$. For input code $A$ and output code $Z$, the absolute error in ULPs is
+
 $$
 E(A)=\frac{|Z/2^w-1/x|}{2^{-w}}=|Z-2^{2w}/A|.
 $$
@@ -28,11 +29,13 @@ Let $S=2^w$ and $f(A)=S^2/A$. The `w4`, `w8`, and `w12` modules use the low $w$ 
 For the interpolated modules, divide the input-code interval into $N$ equal segments of width $L=S/N$. For input code $A$, compute the segment index $s=\lfloor(A-S)/L\rfloor$, the remainder $r=(A-S)-sL$, and local position $t=r/L$. Segment endpoints are $A_0=S+sL$ and $A_1=A_0+L$.
 
 The `w16` module uses $N=256$ and linear interpolation. Its table stores Q2 integer coefficients $B=\mathrm{round}(4f(A_0))$ and $D=\mathrm{round}(4(f(A_0)-f(A_1)))$. The output code is calculated with integer arithmetic and round-to-nearest:
+
 $$
 Z=\left\lfloor\frac{BL-Dr+2L}{4L}\right\rfloor.
 $$
 
 The `w20` and `w24` modules use $N=64$ and $N=256$, respectively, and quadratic interpolation. Each segment stores Q2 integer coefficients
+
 $$
 \begin{array}{l}
 B=\mathrm{round}(4f(A_0)),\\
@@ -42,6 +45,7 @@ C=\mathrm{round}\left(4\left(\frac{f(A_0)+f(A_1)}{2}-f(A_0+L/2)\right)\right).
 $$
 
 The corresponding output code is
+
 $$
 Z=\left\lfloor\frac{BL^2-DrL-4Cr(L-r)+2L^2}{4L^2}\right\rfloor.
 $$
